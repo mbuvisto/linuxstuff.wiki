@@ -27,19 +27,19 @@ If it’s the first time logging into the server from your Windows machine, you�
 
 ![](http://tecflax.co.ke/img2.png) 
 
-_Click yes to accept the connection._
+_Click **Yes** to accept the connection._
 
 Terminal with prompt below appears.
 
 `login as:`
 
-_Enter **username** and then click enter_
+_Enter **username** and then click Enter_
 
 Then a password prompt appears.
 
 `user@eurovps.ssh.com’s password:`
 
-_Enter **password** and then click enter._
+_Enter **password** and then click Enter._
 
 > Note: You’ll not see any characters displayed or cursor moving as you type your password as this is SSH's inbuilt security feature.
 
