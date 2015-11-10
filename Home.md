@@ -27,17 +27,22 @@ Enter the ip address or domain name of the remote linux server in the _Host Name
 
 If it’s the first time logging into the server from your Windows machine, you’ll see the prompt below.
 
- 
- 
+![](http://tecflax.co.ke/img2.png) 
+
 Click yes to accept the connection.
+
 Terminal with prompt below appears.
-login as:
+`login as:`
 Enter username and then click enter
+
 Then a password prompt appears.
-user@eurovps.ssh.com’s password:
+`user@eurovps.ssh.com’s password:`
 Enter password and then click enter.
-Note: You’ll not see any characters displayed or cursor moving as you type your password as this is SSH inbuilt security feature.
+
+> Note: You’ll not see any characters displayed or cursor moving as you type your password as this is SSH inbuilt security feature.
+
 Upon successful entry of the password you’ll see an output like below, indicating that you’ve successfully logged into the remote linux server via ssh
-Last login: Wed Nov  4 10:06:20 2015 from 198.10.0.5
-user@eurovps.ssh.com [~]#
+`Last login: Wed Nov  4 10:06:20 2015 from 198.10.0.5`
+`user@eurovps.ssh.com [~]#`
+
 Congratulations, you can now run shell commands in the server.
