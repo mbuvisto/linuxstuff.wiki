@@ -15,7 +15,7 @@ Before you start, you must have the SSH login details for the remote linux serve
 
 ## Download Putty
 
-Putty is an open source ssh client based on Windows and Unix. This tool will help you log into linux remote server via ssh. [Download](the.earth.li/~sgtatham/putty/latest/x86/putty.exe) the putty tool from its [official website](http://www.putty.org/).
+Putty is an open source ssh client based on Windows and Unix. This tool will help you log into linux remote server via ssh. [Download](http://the.earth.li/~sgtatham/putty/latest/x86/putty.exe) the putty tool from its [official website](http://www.putty.org/).
 
 Go to the folder with the downloaded putty and double click on `putty.exe` file to launch the application.
 
