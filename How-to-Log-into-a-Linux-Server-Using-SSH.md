@@ -29,7 +29,7 @@ If itâ€™s the first time logging into the server from your Windows machine, youâ
 
 _Click **Yes** to accept the connection._
 
-## Log into linux server
+## Log into Linux Server
 
 Terminal with prompt below appears.
 
