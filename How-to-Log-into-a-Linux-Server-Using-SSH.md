@@ -41,7 +41,7 @@ Then a password prompt appears.
 
 _Enter password and then click enter._
 
-> Note: You’ll not see any characters displayed or cursor moving as you type your password as this is SSH inbuilt security feature.
+> Note: You’ll not see any characters displayed or cursor moving as you type your password as this is SSH's inbuilt security feature.
 
 Upon successful entry of the password you’ll see an output like below, indicating that you’ve successfully logged into the remote linux server via ssh
 
