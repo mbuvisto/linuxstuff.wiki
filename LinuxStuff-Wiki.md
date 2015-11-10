@@ -2,9 +2,9 @@
 
 ## Overview
 
-SSH stands for **Secure Shell**. SSH is SSL (Secure Socket Layer) encrypted protocol used to access a remote linux server and run shell commands. There are two ways of SSH access, namely; 
-1. Password access 
-2. SSH keys access
+SSH stands for **Secure Shell**. SSH is _SSL (Secure Socket Layer)_ encrypted protocol used to access a remote linux server and run shell commands. There are two ways of SSH access, namely; 
+    1. Password access 
+    2. SSH keys access
 
 You can access linux remote server from any machine with any operating system including Windows, MacOS or Linux (Ubuntu, Centos, e.t.c). In this article, you’ll learn how to access remote linux server using ssh password access from Windows machine.
 
@@ -32,7 +32,7 @@ If it’s the first time logging into the server from your Windows machine, you�
 Click yes to accept the connection.
 
 Terminal with prompt below appears.
-`login as:`
+   login as:
 Enter username and then click enter
 
 Then a password prompt appears.
