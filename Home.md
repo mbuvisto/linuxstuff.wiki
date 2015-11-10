@@ -1,5 +1,3 @@
-# Welcome to the linuxstuff wiki!
-
 # How to Log into a Linux Server Using SSH
 
 ## Overview
@@ -22,10 +20,14 @@ Before you start, you must have the SSH login details for the remote linux serve
 Putty is an open source ssh client based on Windows and Unix. This tool will help you log into linux remote server via ssh. [Download](the.earth.li/~sgtatham/putty/latest/x86/putty.exe) the putty tool from its [official website](http://www.putty.org/).
 
 Go to the folder with the downloaded putty and double click on `putty.exe` file to launch the application.
-Enter the ip address or domain name of the remote linux server in the “Host Name (or IP Address)” field, then click on the “Open” button to initiate the SSH session.
- 
 
-If it’s the first time logging into the server from your Windows machine, you’ll see the prompt below. 
+![Putty Application](http://tecflax.co.ke/img1.png)
+
+Enter the ip address or domain name of the remote linux server in the _Host Name (or IP Address)_ field, then click on the _Open_ button to initiate the SSH session.
+
+If it’s the first time logging into the server from your Windows machine, you’ll see the prompt below.
+
+ 
  
 Click yes to accept the connection.
 Terminal with prompt below appears.
