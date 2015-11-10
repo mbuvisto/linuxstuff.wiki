@@ -21,7 +21,7 @@ Go to the folder with the downloaded putty and double click on `putty.exe` file 
 
 ![Putty Application](http://tecflax.co.ke/img1.png)
 
-Enter the _ip address or domain name_ of the remote linux server in the _Host Name (or IP Address)_ field, then click on the _Open_ button to initiate the SSH session.
+Enter the **_ip address or domain name_** of the remote linux server in the _Host Name (or IP Address)_ field, then click on the _Open_ button to initiate the SSH session.
 
 If it’s the first time logging into the server from your Windows machine, you’ll see the prompt below.
 
@@ -33,13 +33,13 @@ Terminal with prompt below appears.
 
 `login as:`
 
-_Enter username and then click enter_
+_Enter **username** and then click enter_
 
 Then a password prompt appears.
 
 `user@eurovps.ssh.com’s password:`
 
-_Enter password and then click enter._
+_Enter **password** and then click enter._
 
 > Note: You’ll not see any characters displayed or cursor moving as you type your password as this is SSH's inbuilt security feature.
 
