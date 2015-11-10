@@ -21,7 +21,7 @@ Go to the folder with the downloaded putty and double click on `putty.exe` file 
 
 ![Putty Application](http://tecflax.co.ke/img1.png)
 
-Enter the ip address or domain name of the remote linux server in the _Host Name (or IP Address)_ field, then click on the _Open_ button to initiate the SSH session.
+Enter the _ip address or domain name_ of the remote linux server in the _Host Name (or IP Address)_ field, then click on the _Open_ button to initiate the SSH session.
 
 If it’s the first time logging into the server from your Windows machine, you’ll see the prompt below.
 
