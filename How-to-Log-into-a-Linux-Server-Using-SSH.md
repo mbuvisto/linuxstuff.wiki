@@ -1,5 +1,3 @@
-# How to Log into a Linux Server Using SSH
-
 ## Overview
 
 SSH stands for **Secure Shell**. SSH is _SSL (Secure Socket Layer)_ encrypted protocol used to access a remote linux server and run shell commands. There are two ways of SSH access, namely; 
